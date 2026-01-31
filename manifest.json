@@ -1,0 +1,13 @@
+{
+  "name": "FitnessApp 2026",
+  "short_name": "Fitness2026",
+  "description": "Ton coach -16kg été",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f0f8ff",
+  "theme_color": "#00fcef",
+  "icons": [{
+    "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiByeD0iMjQiIGZpbGw9IiMwMEZDREYvIi8+CjxwYXRoIGQ9Ik0zMCAxNDBIMTIwVjE2MEgzMFYxNDBaIE0xMjAgMTQwSDE1MFYxNjBIMTIwVjE0MFoiIGZpbGw9IiNGRjVGQUQiLz4KPHRleHQgeD0iOTYiIHk9IjExNSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0IiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MjAyNjwvdGV4dD4KPC9zdmc+",
+    "sizes": "192x192"
+  }]
+}
